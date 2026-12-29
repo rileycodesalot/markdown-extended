@@ -1,0 +1,4 @@
+* text=auto
+# mde check compares bytes, and exports always use LF.
+*.md text eol=lf
+*.mde text eol=lf

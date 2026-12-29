@@ -1,0 +1,33 @@
+{
+  "name": "markdown-extended",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compile one readable .mde file into an interactive offline HTML page and portable Markdown.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/index.js",
+  "bin": {
+    "mde": "bin/mde.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "spec",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "check:example": "node ./bin/mde.js check examples/retries.mde --format md --against examples/retries.md",
+    "smoke": "node test/package-smoke.js"
+  },
+  "dependencies": {
+    "marked": "18.4.5",
+    "sanitize-html": "^2.19.0"
+  },
+  "devDependencies": {
+    "htmlparser2": "^12.0.0"
+  }
+}
