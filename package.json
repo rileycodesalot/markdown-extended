@@ -1,0 +1,27 @@
+{
+  "name": "markdown-extended",
+  "version": "0.1.0",
+  "description": "Compile Markdown Extended documents to offline HTML or portable Markdown",
+  "type": "module",
+  "exports": "./src/index.js",
+  "bin": {
+    "mde": "./bin/mde.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "spec",
+    "examples"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "entities": "9.0.0",
+    "marked": "18.4.5"
+  }
+}
